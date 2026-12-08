@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0-beta (2026-12-08)
+- Works offline: after the first visit the whole game is kept on the device.
+- Install it as an app: "Add to Home Screen" (iPhone/iPad, Safari) or "Install app" (Android/Chrome, desktop),
+  with its own icon. It starts full screen, like an app.
+- The browser is asked to keep the saves (persistent storage).
+
 ## 0.1.0-beta (2026-12-08)
 First public beta.
 - Maple Street: levels 1-9 (The storm, The children, The school, Sports day, Power cut,

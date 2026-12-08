@@ -6,6 +6,12 @@
 <meta name="theme-color" content="#b9d68c">
 <title>Hometown Heroes</title>
 <link rel="stylesheet" href="game.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hometown Heroes">
 </head>
 <body>
 <canvas id="cv"></canvas>
@@ -30,5 +36,10 @@
 
 <script src="graphics.js"></script>
 <script src="game.js"></script>
+<script>
+  // Offline: keep the game on the device (needs https, or localhost with ?sw for testing).
+  if ('serviceWorker' in navigator && (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || /[?&]sw/.test(location.search))) navigator.serviceWorker.register('sw.js');
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); // ask the browser to keep the saves
+</script>
 </body>
 </html>

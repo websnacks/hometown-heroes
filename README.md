@@ -8,6 +8,15 @@ spelling puzzles, help the neighbours, and bring everyone together for a party.
 
 This is a **beta**: things may still change, and your feedback is welcome (open an issue).
 
+## Install it, play offline
+Open the link once, then:
+- **iPhone / iPad (Safari):** Share button → **Add to Home Screen**.
+- **Android (Chrome):** menu ⋮ → **Install app** (or **Add to Home screen**).
+- **Computer (Chrome / Edge):** the install icon in the address bar.
+
+After that it starts from its own icon and works without internet. Updates arrive by themselves
+the next time it opens with internet.
+
 ## How to play
 - Walk: drag anywhere on the screen, or use the arrow keys / WASD.
 - Use things and talk to people: the yellow button, Space or E.
