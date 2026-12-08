@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#b9d68c">
+<title>Hometown Heroes</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="hud" hidden>
+  <div class="top">
+    <div class="energy" id="energy" title="Energy"><span>⚡</span><div class="bar"><i id="energyFill"></i></div></div>
+    <div class="energy water" id="water" title="Water"><span>💧</span><div class="bar"><i id="waterFill"></i></div></div>
+    <div class="spacer"></div>
+    <button class="chip" id="questBtn">📜 <b id="questCount">0/4</b></button>
+    <button class="chip" id="menuBtn" aria-label="Menu">⏸</button>
+  </div>
+  <div class="bag" id="bag"></div>
+  <div class="toast" id="toast" hidden></div>
+  <div class="hint" id="walkHint" hidden>Drag anywhere to walk</div>
+  <button class="act" id="act" hidden><span id="actIcon"></span><small id="actLabel"></small></button>
+</div>
+
+<div class="dlg" id="dlg" hidden></div>
+<div class="ov" id="ov" hidden></div>
+<div class="screen" id="screen"></div>
+
+<script src="graphics.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
